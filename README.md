@@ -39,6 +39,7 @@ PTSource MiniVM is a general purpose virtual machine for Windows x86 and x64. PT
 * Network support and multiuser environment
 * Printing text to Windows printers
 * Transparent web and network access
+* Blocks all incoming connections to the hosted operating system
 * Does NOT need BIOS virtualization in the host machine
 * [PTSource Imager](https://store.ptsource.eu/soft/ptminivm/utilities#ptimager) hard drive image creator included
 * [PTSource Image Converter](https://store.ptsource.eu/soft/ptminivm/utilities#ptimgconverter) hard drive image converter included
